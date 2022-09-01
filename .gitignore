@@ -1,0 +1,9 @@
+logs/
+*.log
+.DS_Store
+dist/
+coverage/
+AGENTS.md
+node_modules/
+.env
+__pycache__/
