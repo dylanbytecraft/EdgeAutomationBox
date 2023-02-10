@@ -1,0 +1,9 @@
+{
+  "default_profile": "edge-work",
+  "log_directory": "logs",
+  "probes": [
+    "link-heat",
+    "tab-housekeeping",
+    "cookie-status"
+  ]
+}
