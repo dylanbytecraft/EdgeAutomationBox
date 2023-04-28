@@ -1,0 +1,17 @@
+- name: "tab health sweep"
+  description: "Visit the dozen tabs that hold various experimental clones and note any layout shifts."
+  profile: "edge-work"
+  script: "scripts/sweep_tabs.ps1"
+  priority: 7
+
+- name: "cookie sync check"
+  description: "Run a lightweight page that verifies cookie consistency across local and remote profiles."
+  profile: "edge-cookie"
+  script: "scripts/cookie_check.sh"
+  priority: 5
+
+- name: "extension audit"
+  description: "Pull the list of installed extensions, note which ones interact with the automation workspace."
+  profile: "edge-dev"
+  script: "scripts/extension_audit.py"
+  priority: 3
